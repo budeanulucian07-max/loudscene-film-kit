@@ -2,7 +2,7 @@
 
 ## Reporting a problem
 
-If you find a security issue in film-kit, please email **contact@loudscene.com** with "security" in the subject instead of opening a public issue. Include the steps to reproduce and what an attacker could do with it. We reply as soon as we can, fix it in a patch release and credit you in the changelog if you want.
+If you find a security issue in film-kit, please report it privately through [GitHub's private vulnerability reporting](https://github.com/budeanulucian07-max/loudscene-film-kit/security/advisories/new) instead of opening a public issue. Include the steps to reproduce and what an attacker could do with it. We reply as soon as we can, fix it in a patch release and credit you in the changelog if you want.
 
 ## What film-kit trusts
 

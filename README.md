@@ -215,7 +215,7 @@ npx loudscene film <contract address or link> --open
 
 ## Contributing
 
-Issues and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Security reports go by email, see [SECURITY.md](SECURITY.md).
+Issues and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Security reports go through private reporting, see [SECURITY.md](SECURITY.md).
 
 ## License
 
