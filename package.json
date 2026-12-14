@@ -70,10 +70,10 @@
     "prepublishOnly": "pnpm run typecheck && pnpm run test && pnpm run build"
   },
   "dependencies": {
-    "playwright-core": "^1.65.1"
+    "playwright-core": "^1.66.0"
   },
   "devDependencies": {
-    "@types/node": "^22.20.0",
+    "@types/node": "^22.20.8",
     "typescript": "~6.0.3",
     "vitest": "^5.1.0"
   }
